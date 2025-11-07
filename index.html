@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DailyNews - Aaj Ki News</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="imgnews.img.jpg" />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      crossorigin="anonymous"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold text-warning d-flex align-items-center" href="#">
+          <img
+            src="imgnews.img.jpg"
+            width="35"
+            height="35"
+            class="me-2 rounded-circle"
+            alt="logo"
+          />
+          DailyNews
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" id="india">India</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" id="technology">Technology</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" id="sports">Sports</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" id="business">Business</a></li>
+          </ul>
+
+          <form id="searchForm" class="d-flex ms-3">
+            <input
+              class="form-control me-2"
+              type="search"
+              id="searchText"
+              placeholder="Search news..."
+            />
+            <button class="btn btn-outline-warning" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- News Container -->
+    <div class="container mt-5 pt-5">
+      <div id="newsContainer" class="row gy-4"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light mt-5 pt-4 pb-3">
+      <div class="container text-center text-md-start">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h5 class="text-warning fw-bold">DailyNews</h5>
+            <p>
+              Your trusted source for the latest headlines across India and the world.
+              Updated daily with real-time stories.
+            </p>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h5 class="text-warning">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Technology</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Sports</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Business</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h5 class="text-warning">Connect with Us</h5>
+            <div class="d-flex justify-content-center justify-content-md-start gap-3">
+              <a href="#" class="text-light fs-5"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="text-light fs-5"><i class="fab fa-facebook"></i></a>
+              <a href="#" class="text-light fs-5"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="text-light fs-5"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr class="bg-secondary" />
+        <p class="text-center small mb-0">
+          &copy; <span id="year"></span> DailyNews | Built with ❤️ by Rahul
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+  </body>
+</html>
